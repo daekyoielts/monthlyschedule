@@ -24,7 +24,6 @@ SUMMARY:[BRM] Invi | 이현명(SV)
 DESCRIPTION:베뉴: BRM 관악구 보라매로3길 23 대교타워 2층\n역할: Invi
 LOCATION:BRM 관악구 보라매로3길 23 대교타워 2층
 END:VEVENT
-
 BEGIN:VEVENT
 UID:ioc-daekyo-2026-12-05-최정의@schedule
 DTSTART;TZID=Asia/Seoul:20261205T073000
@@ -33,7 +32,6 @@ SUMMARY:[BRM] 최정의 Invi
 LOCATION:관악구 보라매로3길 23 대교타워 2층
 DESCRIPTION:함께 근무: 김현서(SV)
 END:VEVENT
-
 BEGIN:VEVENT
 UID:ioc-daekyo-2026-12-06-최정의@schedule
 DTSTART;TZID=Asia/Seoul:20261206T073000
@@ -42,7 +40,6 @@ SUMMARY:[BRM] 최정의 Invi
 LOCATION:관악구 보라매로3길 23 대교타워 2층
 DESCRIPTION:함께 근무: 임예나(SV)
 END:VEVENT
-
 BEGIN:VEVENT
 UID:ioc-daekyo-2026-12-20-최정의@schedule
 DTSTART;TZID=Asia/Seoul:20261220T073000
@@ -51,5 +48,20 @@ SUMMARY:[BRM] 최정의 Invi
 LOCATION:관악구 보라매로3길 23 대교타워 2층
 DESCRIPTION:함께 근무: 이현명(SV)
 END:VEVENT
-
+BEGIN:VEVENT
+UID:ioc-daekyo-2027-01-10-최정의@schedule
+DTSTART;TZID=Asia/Seoul:20270110T073000
+DTEND;TZID=Asia/Seoul:20270110T170000
+SUMMARY:[BRM] 최정의 Invi
+LOCATION:관악구 보라매로3길 23 대교타워 2층
+DESCRIPTION:UKVI\n함께 근무: 김현서(SV)
+END:VEVENT
+BEGIN:VEVENT
+UID:ioc-daekyo-2027-01-24-최정의@schedule
+DTSTART;TZID=Asia/Seoul:20270124T073000
+DTEND;TZID=Asia/Seoul:20270124T170000
+SUMMARY:[BRM] 최정의 Invi
+LOCATION:관악구 보라매로3길 23 대교타워 2층
+DESCRIPTION:UKVI\n함께 근무: 김현서(SV)
+END:VEVENT
 END:VCALENDAR
