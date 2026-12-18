@@ -372,7 +372,7 @@ DTSTART;TZID=Asia/Seoul:20261226T072900
 DTEND;TZID=Asia/Seoul:20261226T170000
 SUMMARY:[DAH] 김자향 SV
 LOCATION:강남구 강남대로94길 59 2층
-DESCRIPTION:함께 근무: 이윤정(Invi), 정하나(T1)
+DESCRIPTION:함께 근무: 이윤정(Invi), 정하나(T1), 박강희(T1)
 END:VEVENT
 BEGIN:VEVENT
 UID:ioc-daekyo-2026-12-27-김자향@schedule
@@ -380,7 +380,7 @@ DTSTART;TZID=Asia/Seoul:20261227T072900
 DTEND;TZID=Asia/Seoul:20261227T170000
 SUMMARY:[DAH] 김자향 Invi
 LOCATION:강남구 강남대로94길 59 2층
-DESCRIPTION:함께 근무: 이윤정(SV), 정하나(T2)
+DESCRIPTION:함께 근무: 이윤정(SV), 정하나(T2), 박강희(T2)
 END:VEVENT
 BEGIN:VEVENT
 UID:ioc-daekyo-2026-12-28-김자향@schedule
