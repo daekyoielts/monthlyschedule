@@ -370,9 +370,9 @@ BEGIN:VEVENT
 UID:ioc-daekyo-2026-12-25-정은희@schedule
 DTSTART;TZID=Asia/Seoul:20261225T073000
 DTEND;TZID=Asia/Seoul:20261225T170000
-SUMMARY:[WJL] 정은희 SV 🎄
-LOCATION:강남구 강남대로96길 5 4층
-DESCRIPTION:함께 근무: 김효경(Invi)
+SUMMARY:[DAH] 정은희 SV 🎄
+LOCATION:강남구 강남대로94길 59 2층
+DESCRIPTION:함께 근무: 이윤정(Invi)
 END:VEVENT
 BEGIN:VEVENT
 UID:ioc-daekyo-2026-12-26-정은희@schedule
