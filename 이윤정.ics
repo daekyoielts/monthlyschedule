@@ -435,9 +435,9 @@ BEGIN:VEVENT
 UID:ioc-daekyo-2026-12-29-이윤정@schedule
 DTSTART;TZID=Asia/Seoul:20261229T073000
 DTEND;TZID=Asia/Seoul:20261229T170000
-SUMMARY:[WJL] 이윤정 Invi
-LOCATION:강남구 강남대로96길 5 4층
-DESCRIPTION:함께 근무: 정은희(SV)
+SUMMARY:[DAH] 이윤정 Invi
+LOCATION:강남구 강남대로94길 59 2층
+DESCRIPTION:함께 근무: 김현서(SV)
 END:VEVENT
 BEGIN:VEVENT
 UID:ioc-daekyo-2026-12-30-이윤정@schedule
